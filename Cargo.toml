@@ -1,10 +1,10 @@
 [package]
 name = "bevy_composable"
-version = "0.5.1"
+version = "0.6.0"
 edition = "2021"
 
 [dependencies]
-bevy = {version = "0.16"}
+bevy = {version = "0.18"} 
 
 [dev-dependencies]
-bevy-inspector-egui = {version = "0.31"}
+bevy-inspector-egui = {version = "0.36"} 
